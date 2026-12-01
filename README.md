@@ -8,41 +8,34 @@ I am a game developer specializing in gameplay systems, Unity tooling, and techn
 [![Bluesky](https://img.shields.io/badge/Bluesky-haruchanz64-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/haruchanz64.bsky.social)
 [![DEV](https://img.shields.io/badge/DEV-haruchanz64-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/haruchanz64)
 
-## Unity 6 Systems and Tooling
+## Featured Unity 6 Projects
 
-### Gameplay Systems
-
-| Package | Scope | What it does |
+| Package | Area | What it does |
 | :--- | :--- | :--- |
-| [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Runtime + Editor | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
-| [CommonEventsEngine](https://github.com/haruchanz64/CommonEventsEngine) | Runtime + Editor | RPG Maker-inspired event scripting framework with global switches/variables, uGUI dialogue/fader, and a UI Toolkit workbench |
-| [PlayablesAnimatorController](https://github.com/haruchanz64/PlayablesAnimatorController) | Runtime + Editor | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
-| [GachaEngine](https://github.com/haruchanz64/GachaEngine) | Runtime + Editor | Configurable banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
-| [MelodyRecognitionEngine](https://github.com/haruchanz64/MelodyRecognitionEngine) | Runtime + Editor | Real-time Burst-compiled humming and instrument melody recognition with YIN pitch tracking, staff HUD, and UI Toolkit workbench |
-| [UtilityAIEngine](https://github.com/haruchanz64/UtilityAIEngine) | Runtime + Editor | Utility AI runtime engine with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit workbench debugger |
+| [NetQAToolkit](https://github.com/haruchanz64/NetQAToolkit) | Multiplayer QA & Tooling | Unified multiplayer QA workbench combining NGO, Mirror, and FishNet static scene/prefab auditing (hierarchy badges, pre-build guard) with a localhost UDP/TCP network simulator, Painter2D bandwidth inspector, chaos timeline, and combined QA reports |
+| [ScriptableDataToolkit](https://github.com/haruchanz64/ScriptableDataToolkit) | Editor & Data Pipeline | Unified UI Toolkit workbench for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch-creating, bulk-editing, renaming, generating C# classes, and round-trip CSV export |
+| [UtilityAIEngine](https://github.com/haruchanz64/UtilityAIEngine) | Gameplay Systems & AI | Utility AI runtime engine with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit workbench debugger |
+| [UnityAuthCore](https://github.com/haruchanz64/UnityAuthCore) | Networking & Backend | Backend-agnostic auth and typed REST API framework with single-flight 401 refresh, multiplayer connection approval, OpenAPI 3.0 spec, a UI Toolkit console, and a Docker reference server |
+| [MelodyRecognitionEngine](https://github.com/haruchanz64/MelodyRecognitionEngine) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN pitch tracking, staff HUD, and a UI Toolkit workbench |
+| [DevQAToolkit](https://github.com/haruchanz64/DevQAToolkit) | QA & Diagnostics | Zero-dependency in-game bug reporter, repro capture, and release-guarded debug command console bundling screenshots, logs, input trails, and console history into `.zip` archives or webhooks with a UI Toolkit Editor workbench |
 
-### Networking and Backend
+<details>
+<summary><strong>More Unity 6 Packages (8)</strong></summary>
 
-| Package | Scope | What it does |
+<br>
+
+| Package | Area | What it does |
 | :--- | :--- | :--- |
-| [NetQAToolkit](https://github.com/haruchanz64/NetQAToolkit) | Runtime + Editor | Unified multiplayer QA workbench combining NGO, Mirror, and FishNet static scene/prefab auditing (hierarchy badges, pre-build guard) with a localhost UDP/TCP network simulator, Painter2D bandwidth inspector, chaos timeline, and combined QA reports |
-| [UnityAuthCore](https://github.com/haruchanz64/UnityAuthCore) | Runtime + Editor | Backend-agnostic auth and typed REST API framework with single-flight 401 refresh, multiplayer connection approval, a UI Toolkit console, and a Docker reference server |
+| [PlayablesAnimatorController](https://github.com/haruchanz64/PlayablesAnimatorController) | Gameplay Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
+| [GameBalancer](https://github.com/haruchanz64/GameBalancer) | Systems & Economy | Runtime math/simulation library and UI Toolkit workbench for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
+| [AssetImportRules](https://github.com/haruchanz64/AssetImportRules) | Asset Pipeline | Rule-driven Editor pipeline for auditing and optimizing Sprite, UI, Texture, 3D Model, and Audio imports |
+| [GachaEngine](https://github.com/haruchanz64/GachaEngine) | Gameplay Systems | Configurable banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
+| [CommonEventsEngine](https://github.com/haruchanz64/CommonEventsEngine) | Gameplay Systems | RPG Maker-inspired event scripting framework with global switches/variables, uGUI dialogue/fader, and a UI Toolkit workbench |
+| [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Gameplay Systems | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
+| [UnityEventAuditor](https://github.com/haruchanz64/UnityEventAuditor) | Editor Tooling | Editor scanner for locating, auditing, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
+| [SaveEncryptionToolkit](https://github.com/haruchanz64/SaveEncryptionToolkit) | Runtime Security | Pluggable encryption and serialization utilities that decouple storage security from save schemas |
 
-### Editor, Data, and Content Pipelines
-
-| Package | Scope | What it does |
-| :--- | :--- | :--- |
-| [AssetImportRules](https://github.com/haruchanz64/AssetImportRules) | Editor | Rule-driven Editor pipeline for auditing and optimizing Sprite, UI, Texture, 3D Model, and Audio imports |
-| [GameBalancer](https://github.com/haruchanz64/GameBalancer) | Runtime + Editor | Runtime math/simulation library and UI Toolkit workbench for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
-| [SaveEncryptionToolkit](https://github.com/haruchanz64/SaveEncryptionToolkit) | Runtime | Pluggable encryption and serialization utilities that decouple storage security from save schemas |
-| [ScriptableDataToolkit](https://github.com/haruchanz64/ScriptableDataToolkit) | Editor | Unified UI Toolkit workbench for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch-creating, bulk-editing, renaming, generating C# classes, and round-trip CSV export |
-| [UnityEventAuditor](https://github.com/haruchanz64/UnityEventAuditor) | Editor | Editor scanner for locating, auditing, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
-
-### QA and Debugging
-
-| Package | Scope | What it does |
-| :--- | :--- | :--- |
-| [DevQAToolkit](https://github.com/haruchanz64/DevQAToolkit) | Runtime + Editor | Zero-dependency in-game bug reporter, repro capture, and release-guarded debug command console bundling screenshots, logs, input trails, and console history into `.zip` archives or webhooks with a UI Toolkit Editor workbench |
+</details>
 
 ## Games
 
