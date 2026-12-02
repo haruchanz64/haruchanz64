@@ -12,12 +12,12 @@ I am a game developer specializing in gameplay systems, Unity tooling, and techn
 
 | Package | Area | What it does |
 | :--- | :--- | :--- |
-| [NetQAToolkit](https://github.com/haruchanz64/NetQAToolkit) | Multiplayer QA & Tooling | Unified multiplayer QA workbench combining NGO, Mirror, and FishNet static scene/prefab auditing (hierarchy badges, pre-build guard) with a localhost UDP/TCP network simulator, Painter2D bandwidth inspector, chaos timeline, and combined QA reports |
-| [ScriptableDataToolkit](https://github.com/haruchanz64/ScriptableDataToolkit) | Editor & Data Pipeline | Unified UI Toolkit workbench for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch-creating, bulk-editing, renaming, generating C# classes, and round-trip CSV export |
-| [UtilityAIEngine](https://github.com/haruchanz64/UtilityAIEngine) | Gameplay Systems & AI | Utility AI runtime engine with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit workbench debugger |
-| [UnityAuthCore](https://github.com/haruchanz64/UnityAuthCore) | Networking & Backend | Backend-agnostic auth and typed REST API framework with single-flight 401 refresh, multiplayer connection approval, OpenAPI 3.0 spec, a UI Toolkit console, and a Docker reference server |
-| [MelodyRecognitionEngine](https://github.com/haruchanz64/MelodyRecognitionEngine) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN pitch tracking, staff HUD, and a UI Toolkit workbench |
-| [DevQAToolkit](https://github.com/haruchanz64/DevQAToolkit) | QA & Diagnostics | Zero-dependency in-game bug reporter, repro capture, and release-guarded debug command console bundling screenshots, logs, input trails, and console history into `.zip` archives or webhooks with a UI Toolkit Editor workbench |
+| [Haru.NetQA](https://github.com/haruchanz64/Haru.NetQA) | Multiplayer QA & Tooling | Multiplayer QA suite combining NGO, Mirror, and FishNet static scene/prefab auditing (hierarchy badges, pre-build guard) with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, chaos timeline, and QA report export |
+| [Haru.DataSheets](https://github.com/haruchanz64/Haru.DataSheets) | Editor & Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
+| [Haru.UtilityAI](https://github.com/haruchanz64/Haru.UtilityAI) | Gameplay Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
+| [Haru.Auth](https://github.com/haruchanz64/Haru.Auth) | Networking & Backend | Backend-agnostic authentication and typed REST client with single-flight 401 refresh, multiplayer connection approval, OpenAPI 3.0 spec, a UI Toolkit console, and a Docker reference server |
+| [Haru.MelodyDSP](https://github.com/haruchanz64/Haru.MelodyDSP) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
+| [Haru.Diagnostics](https://github.com/haruchanz64/Haru.Diagnostics) | QA & Diagnostics | In-game bug reporter, repro capture, and developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
 
 <details>
 <summary><strong>More Unity Packages (8)</strong></summary>
@@ -26,14 +26,14 @@ I am a game developer specializing in gameplay systems, Unity tooling, and techn
 
 | Package | Area | What it does |
 | :--- | :--- | :--- |
-| [PlayablesAnimatorController](https://github.com/haruchanz64/PlayablesAnimatorController) | Gameplay Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
-| [GameBalancer](https://github.com/haruchanz64/GameBalancer) | Systems & Economy | Runtime math/simulation library and UI Toolkit workbench for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
-| [AssetImportRules](https://github.com/haruchanz64/AssetImportRules) | Asset Pipeline | Rule-driven Editor pipeline for auditing and optimizing Sprite, UI, Texture, 3D Model, and Audio imports |
-| [GachaEngine](https://github.com/haruchanz64/GachaEngine) | Gameplay Systems | Configurable banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
-| [CommonEventsEngine](https://github.com/haruchanz64/CommonEventsEngine) | Gameplay Systems | RPG Maker-inspired event scripting framework with global switches/variables, uGUI dialogue/fader, and a UI Toolkit workbench |
-| [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Gameplay Systems | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
-| [UnityEventAuditor](https://github.com/haruchanz64/UnityEventAuditor) | Editor Tooling | Editor scanner for locating, auditing, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
-| [SaveEncryptionToolkit](https://github.com/haruchanz64/SaveEncryptionToolkit) | Runtime Security | Pluggable encryption and serialization utilities that decouple storage security from save schemas |
+| [Haru.Playables](https://github.com/haruchanz64/Haru.Playables) | Gameplay Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
+| [Haru.Balance](https://github.com/haruchanz64/Haru.Balance) | Systems & Economy | Runtime math/simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
+| [Haru.AssetPolicy](https://github.com/haruchanz64/Haru.AssetPolicy) | Asset Pipeline | Rule-driven Editor pipeline for auditing and enforcing Sprite, UI, Texture, 3D Model, and Audio import settings |
+| [Haru.DropRates](https://github.com/haruchanz64/Haru.DropRates) | Gameplay Systems | Banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
+| [Haru.EventScript](https://github.com/haruchanz64/Haru.EventScript) | Gameplay Systems | Tick-driven event scripting system with global switches/variables, uGUI dialogue/fader, and a step debugger |
+| [Haru.Locomotion](https://github.com/haruchanz64/Haru.Locomotion) | Gameplay Systems | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
+| [Haru.EventAudit](https://github.com/haruchanz64/Haru.EventAudit) | Editor Tooling | Editor scanner for finding, validating, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
+| [Haru.SecureSave](https://github.com/haruchanz64/Haru.SecureSave) | Runtime Security | Save storage library with authenticated AES-CBC + HMAC-SHA256 envelopes, atomic writes, and `.bak` recovery |
 
 </details>
 
