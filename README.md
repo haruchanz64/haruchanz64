@@ -1,6 +1,6 @@
 # Aron Jake Radam (Haru)
 
-I am a game developer specializing in gameplay systems, Unity tooling, and technical game design. I teach game development (BS EMC) at the University of Caloocan City and build open-source Unity 6 packages for gameplay, networking, and QA workflows.
+I am a game developer specializing in gameplay systems, Unity tooling, and technical game design. I teach game development (BS EMC) at the University of Caloocan City and build open-source Unity packages for gameplay, networking, and QA workflows.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-haruchanz64.github.io-111827?style=flat-square)](https://haruchanz64.github.io)
 [![itch.io](https://img.shields.io/badge/itch.io-haruchanz64-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://haruchanz64.itch.io/)
@@ -8,7 +8,7 @@ I am a game developer specializing in gameplay systems, Unity tooling, and techn
 [![Bluesky](https://img.shields.io/badge/Bluesky-haruchanz64-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/haruchanz64.bsky.social)
 [![DEV](https://img.shields.io/badge/DEV-haruchanz64-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/haruchanz64)
 
-## Featured Unity 6 Projects
+## Featured Unity Projects
 
 | Package | Area | What it does |
 | :--- | :--- | :--- |
@@ -20,7 +20,7 @@ I am a game developer specializing in gameplay systems, Unity tooling, and techn
 | [DevQAToolkit](https://github.com/haruchanz64/DevQAToolkit) | QA & Diagnostics | Zero-dependency in-game bug reporter, repro capture, and release-guarded debug command console bundling screenshots, logs, input trails, and console history into `.zip` archives or webhooks with a UI Toolkit Editor workbench |
 
 <details>
-<summary><strong>More Unity 6 Packages (8)</strong></summary>
+<summary><strong>More Unity Packages (8)</strong></summary>
 
 <br>
 
@@ -50,7 +50,7 @@ Playable builds are available on [haruchanz64.itch.io](https://haruchanz64.itch.
 
 | Area | Tech |
 | :--- | :--- |
-| Engines and frameworks | Unity 6, Flutter |
+| Engines and frameworks | Unity, Flutter |
 | Languages | C#, Dart |
 | Databases and backend | PostgreSQL, Supabase, MySQL |
 | Tools | JetBrains Rider, Visual Studio, VS Code, Git, Docker, Figma |
