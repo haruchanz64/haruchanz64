@@ -12,10 +12,10 @@ I am a software engineer building full-stack mobile applications, backend system
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
-| [unity-auth-rest-client](https://github.com/haruchanz64/unity-auth-rest-client) | Backend & REST | Backend-agnostic authentication and typed REST client with single-flight 401 refresh, encrypted token storage, multiplayer connection approval, OpenAPI 3.0 spec, and a Dockerized Node.js reference server |
-| [unity-multiplayer-qa](https://github.com/haruchanz64/unity-multiplayer-qa) | Networking & QA | Multiplayer QA suite combining NGO, Mirror, and FishNet static scene/prefab auditing with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, chaos timeline, and QA report export |
-| [unity-scriptableobject-sheets](https://github.com/haruchanz64/unity-scriptableobject-sheets) | Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
-| [unity-bug-reporter-console](https://github.com/haruchanz64/unity-bug-reporter-console) | QA & Diagnostics | In-game bug reporter, repro capture, and typed developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
+| [AuthClient](https://github.com/haruchanz64/AuthClient) | Backend & REST | Backend-agnostic authentication and typed REST client with single-flight 401 refresh, encrypted token storage, multiplayer connection approval, OpenAPI 3.0 spec, and a Dockerized Node.js reference server |
+| [NetQA](https://github.com/haruchanz64/NetQA) | Networking & QA | Multiplayer QA suite combining NGO, Mirror, and FishNet static scene/prefab auditing with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, chaos timeline, and QA report export |
+| [DataSheets](https://github.com/haruchanz64/DataSheets) | Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
+| [DevDiagnostics](https://github.com/haruchanz64/DevDiagnostics) | QA & Diagnostics | In-game bug reporter, repro capture, and typed developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
 
 <details>
 <summary><strong>More Open-Source Unity Packages (11)</strong></summary>
@@ -24,17 +24,17 @@ I am a software engineer building full-stack mobile applications, backend system
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
-| [unity-cutscene-director](https://github.com/haruchanz64/unity-cutscene-director) | Cinematics & Timeline | Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip locks/checkpoints, custom tracks, uGUI presenters, and a UI Toolkit workbench |
-| [unity-utility-ai](https://github.com/haruchanz64/unity-utility-ai) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
-| [unity-melody-recognition](https://github.com/haruchanz64/unity-melody-recognition) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
-| [unity-playables-animator](https://github.com/haruchanz64/unity-playables-animator) | Animation Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
-| [unity-balance-simulator](https://github.com/haruchanz64/unity-balance-simulator) | Simulation & Math | Runtime math/simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
-| [unity-asset-import-policy](https://github.com/haruchanz64/unity-asset-import-policy) | Asset Pipeline | Rule-driven Editor pipeline for auditing and enforcing Sprite, UI, Texture, 3D Model, and Audio import settings |
-| [unity-gacha-droprates](https://github.com/haruchanz64/unity-gacha-droprates) | Probability Systems | Banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
-| [unity-event-scripting](https://github.com/haruchanz64/unity-event-scripting) | Scripting & State | Tick-driven event scripting system with global switches/variables, uGUI dialogue/fader, and a step debugger |
-| [unity-character-locomotion](https://github.com/haruchanz64/unity-character-locomotion) | Character Systems | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
-| [unity-event-auditor](https://github.com/haruchanz64/unity-event-auditor) | Static Auditing | Editor scanner for finding, validating, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
-| [unity-encrypted-save](https://github.com/haruchanz64/unity-encrypted-save) | Security & Storage | Save storage library with authenticated AES-CBC + HMAC-SHA256 envelopes, atomic writes, and `.bak` recovery |
+| [CutsceneDirector](https://github.com/haruchanz64/CutsceneDirector) | Cinematics & Timeline | Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip locks/checkpoints, custom tracks, uGUI presenters, and a UI Toolkit workbench |
+| [UtilityAI](https://github.com/haruchanz64/UtilityAI) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
+| [MelodyDSP](https://github.com/haruchanz64/MelodyDSP) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
+| [PlayablesAnimator](https://github.com/haruchanz64/PlayablesAnimator) | Animation Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
+| [BalanceSim](https://github.com/haruchanz64/BalanceSim) | Simulation & Math | Runtime math/simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
+| [AssetPolicy](https://github.com/haruchanz64/AssetPolicy) | Asset Pipeline | Rule-driven Editor pipeline for auditing and enforcing Sprite, UI, Texture, 3D Model, and Audio import settings |
+| [DropRates](https://github.com/haruchanz64/DropRates) | Probability Systems | Banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
+| [EventScript](https://github.com/haruchanz64/EventScript) | Scripting & State | Tick-driven event scripting system with global switches/variables, uGUI dialogue/fader, and a step debugger |
+| [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Character Systems | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
+| [EventAudit](https://github.com/haruchanz64/EventAudit) | Static Auditing | Editor scanner for finding, validating, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
+| [SecureSave](https://github.com/haruchanz64/SecureSave) | Security & Storage | Save storage library with authenticated AES-CBC + HMAC-SHA256 envelopes, atomic writes, and `.bak` recovery |
 
 </details>
 
