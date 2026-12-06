@@ -16,16 +16,17 @@ I am a software engineer building full-stack mobile applications, backend system
 | [unity-multiplayer-qa](https://github.com/haruchanz64/unity-multiplayer-qa) | Networking & QA | Multiplayer QA suite combining NGO, Mirror, and FishNet static scene/prefab auditing with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, chaos timeline, and QA report export |
 | [unity-scriptableobject-sheets](https://github.com/haruchanz64/unity-scriptableobject-sheets) | Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
 | [unity-bug-reporter-console](https://github.com/haruchanz64/unity-bug-reporter-console) | QA & Diagnostics | In-game bug reporter, repro capture, and typed developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
-| [unity-utility-ai](https://github.com/haruchanz64/unity-utility-ai) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
-| [unity-melody-recognition](https://github.com/haruchanz64/unity-melody-recognition) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
 
 <details>
-<summary><strong>More Open-Source Unity Packages (8)</strong></summary>
+<summary><strong>More Open-Source Unity Packages (11)</strong></summary>
 
 <br>
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
+| [unity-cutscene-director](https://github.com/haruchanz64/unity-cutscene-director) | Cinematics & Timeline | Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip locks/checkpoints, custom tracks, uGUI presenters, and a UI Toolkit workbench |
+| [unity-utility-ai](https://github.com/haruchanz64/unity-utility-ai) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
+| [unity-melody-recognition](https://github.com/haruchanz64/unity-melody-recognition) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
 | [unity-playables-animator](https://github.com/haruchanz64/unity-playables-animator) | Animation Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
 | [unity-balance-simulator](https://github.com/haruchanz64/unity-balance-simulator) | Simulation & Math | Runtime math/simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
 | [unity-asset-import-policy](https://github.com/haruchanz64/unity-asset-import-policy) | Asset Pipeline | Rule-driven Editor pipeline for auditing and enforcing Sprite, UI, Texture, 3D Model, and Audio import settings |
@@ -36,15 +37,6 @@ I am a software engineer building full-stack mobile applications, backend system
 | [unity-encrypted-save](https://github.com/haruchanz64/unity-encrypted-save) | Security & Storage | Save storage library with authenticated AES-CBC + HMAC-SHA256 envelopes, atomic writes, and `.bak` recovery |
 
 </details>
-
-## Games
-
-Playable builds are available on [haruchanz64.itch.io](https://haruchanz64.itch.io/):
-
-- [Trash Frenzy](https://haruchanz64.itch.io/trashfrenzy) (Android, Capstone Project): 2D action side-scroller promoting water pollution awareness.
-- [Orders Please](https://haruchanz64.itch.io/orders-please) (Windows): street food vendor simulator.
-- [Cyclescape](https://haruchanz64.itch.io/cyclescape) (Android): educational top-down shooter.
-- [Night Light](https://haruchanz64.itch.io/night-light) (Windows): platformer.
 
 ## Stack
 
