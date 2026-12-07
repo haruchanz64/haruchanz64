@@ -40,8 +40,8 @@ I'm Haru, a software engineer building full-stack mobile apps, backend systems, 
 | :--- | :--- |
 | Languages | C#, Dart |
 | Frameworks and engines | Flutter, Unity |
-| Databases and backend | PostgreSQL, Supabase, MySQL |
-| Tools | JetBrains Rider, Visual Studio, VS Code, Git, Docker, Postman, Figma |
+| Databases and backend | PostgreSQL, Supabase |
+| Tools | JetBrains Rider, Visual Studio, VS Code, Git, Docker, Figma |
 
 ## Background
 
