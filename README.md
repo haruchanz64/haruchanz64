@@ -12,18 +12,19 @@ I am a software engineer building full-stack mobile applications, backend system
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
+| [LevelDesignKit](https://github.com/haruchanz64/LevelDesignKit) | Level Design & Worldbuilding | Editor-only 2D & 3D Unity level design placement suite with a UI Toolkit palette, Scene View overlay, grid/surface snapping, scatter/line/rect brushes, and Tilemap painting |
 | [CutsceneDirector](https://github.com/haruchanz64/CutsceneDirector) | Cinematics & Timeline | Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip locks/checkpoints, custom tracks, uGUI presenters, and a UI Toolkit workbench |
 | [DeveloperDiagnostics](https://github.com/haruchanz64/DeveloperDiagnostics) | QA & Diagnostics | In-game bug reporter, repro capture, and typed developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
 | [NetworkQualityAssurance](https://github.com/haruchanz64/NetworkQualityAssurance) | Networking & QA | Multiplayer QA suite combining NGO, Mirror, and FishNet static scene/prefab auditing with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, chaos timeline, and QA report export |
-| [DataSheets](https://github.com/haruchanz64/DataSheets) | Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
 
 <details>
-<summary><strong>More Open-Source Unity Packages (11)</strong></summary>
+<summary><strong>More Open-Source Unity Packages (12)</strong></summary>
 
 <br>
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
+| [DataSheets](https://github.com/haruchanz64/DataSheets) | Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
 | [UtilityAgents](https://github.com/haruchanz64/UtilityAgents) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
 | [MelodyRecognition](https://github.com/haruchanz64/MelodyRecognition) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
 | [GachaBannerSystem](https://github.com/haruchanz64/GachaBannerSystem) | Probability Systems | Banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
