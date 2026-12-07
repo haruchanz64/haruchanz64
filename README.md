@@ -13,8 +13,8 @@ I am a software engineer building full-stack mobile applications, backend system
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
 | [CutsceneDirector](https://github.com/haruchanz64/CutsceneDirector) | Cinematics & Timeline | Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip locks/checkpoints, custom tracks, uGUI presenters, and a UI Toolkit workbench |
-| [DevDiagnostics](https://github.com/haruchanz64/DevDiagnostics) | QA & Diagnostics | In-game bug reporter, repro capture, and typed developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
-| [NetQA](https://github.com/haruchanz64/NetQA) | Networking & QA | Multiplayer QA suite combining NGO, Mirror, and FishNet static scene/prefab auditing with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, chaos timeline, and QA report export |
+| [DeveloperDiagnostics](https://github.com/haruchanz64/DeveloperDiagnostics) | QA & Diagnostics | In-game bug reporter, repro capture, and typed developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
+| [NetworkQualityAssurance](https://github.com/haruchanz64/NetworkQualityAssurance) | Networking & QA | Multiplayer QA suite combining NGO, Mirror, and FishNet static scene/prefab auditing with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, chaos timeline, and QA report export |
 | [DataSheets](https://github.com/haruchanz64/DataSheets) | Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
 
 <details>
@@ -24,12 +24,12 @@ I am a software engineer building full-stack mobile applications, backend system
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
-| [UtilityAI](https://github.com/haruchanz64/UtilityAI) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
-| [MelodyDSP](https://github.com/haruchanz64/MelodyDSP) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
+| [UtilityAgents](https://github.com/haruchanz64/UtilityAgents) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
+| [MelodyRecognition](https://github.com/haruchanz64/MelodyRecognition) | Audio DSP & Burst | Real-time Burst-compiled humming and acoustic instrument melody recognition with YIN/MPM pitch tracking, staff HUD, and an editor debugger |
 | [DropRates](https://github.com/haruchanz64/DropRates) | Probability Systems | Banner, soft/hard pity, and Monte Carlo drop-rate simulator with Canvas/3D reveal hooks and a UI Toolkit Banner Simulator |
 | [EventScript](https://github.com/haruchanz64/EventScript) | Scripting & State | Tick-driven event scripting system with global switches/variables, uGUI dialogue/fader, and a step debugger |
-| [AuthClient](https://github.com/haruchanz64/AuthClient) | Backend & REST | Backend-agnostic authentication and typed REST client with single-flight 401 refresh, encrypted token storage, multiplayer connection approval, OpenAPI 3.0 spec, and a Dockerized Node.js reference server |
-| [BalanceSim](https://github.com/haruchanz64/BalanceSim) | Simulation & Math | Runtime math/simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
+| [AuthenticationClient](https://github.com/haruchanz64/AuthenticationClient) | Backend & REST | Backend-agnostic authentication and typed REST client with single-flight 401 refresh, encrypted token storage, multiplayer connection approval, OpenAPI 3.0 spec, and a Dockerized Node.js reference server |
+| [BalanceSimulator](https://github.com/haruchanz64/BalanceSimulator) | Simulation & Math | Runtime math/simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
 | [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Character Systems | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
 | [PlayablesAnimator](https://github.com/haruchanz64/PlayablesAnimator) | Animation Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
 | [AssetPolicy](https://github.com/haruchanz64/AssetPolicy) | Asset Pipeline | Rule-driven Editor pipeline for auditing and enforcing Sprite, UI, Texture, 3D Model, and Audio import settings |
