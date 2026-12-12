@@ -1,23 +1,22 @@
 # Aron Jake S. Radam (Haru)
 
-I'm Haru, a software engineer building full-stack mobile apps, backend systems, and open-source Unity C# tools & runtime systems, while teaching game development at the University of Caloocan City.
+I'm Haru, a Software Engineer focused on gameplay systems and Unity/C# tools programming. I build editor extensions, runtime systems, diagnostics, data workflows, and simulation utilities as reusable open-source packages.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-haruchanz64.github.io-111827?style=flat-square)](https://haruchanz64.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aronjakeradam-0A66C2?style=flat-square)](https://www.linkedin.com/in/aronjakeradam/)
-[![itch.io](https://img.shields.io/badge/itch.io-haruchanz64-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://haruchanz64.itch.io/)
 [![Bluesky](https://img.shields.io/badge/Bluesky-haruchanz64-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/haruchanz64.bsky.social)
 [![DEV](https://img.shields.io/badge/DEV-haruchanz64-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/haruchanz64)
 
-## Featured Open-Source Tools & Libraries
+## Tools I've Built
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
-| [LevelDesignKit](https://github.com/haruchanz64/LevelDesignKit) | Level Design & Worldbuilding | Editor-only 2D & 3D Unity level design placement suite with a UI Toolkit palette, Scene View overlay, grid/surface snapping, scatter/line/rect brushes, and Tilemap painting |
-| [CutsceneDirector](https://github.com/haruchanz64/CutsceneDirector) | Cinematics & Timeline | Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip locks/checkpoints, custom tracks, uGUI presenters, and a UI Toolkit workbench |
-| [UtilityAgents](https://github.com/haruchanz64/UtilityAgents) | Systems & AI | Utility AI runtime with parametric response curves, compensated scoring, an EditMode what-if simulator, and a UI Toolkit debugger |
-| [DeveloperDiagnostics](https://github.com/haruchanz64/DeveloperDiagnostics) | QA & Diagnostics | In-game bug reporter, repro capture, and typed developer command console with automatic release-build command stripping, `.zip` bundles, webhooks, and a UI Toolkit editor window |
-| [EconomyAndBalanceSimulator](https://github.com/haruchanz64/EconomyAndBalanceSimulator) | Simulation & Math | Runtime math/simulation library and UI Toolkit editor for progression curves, Monte Carlo loot/pity odds, combat TTK matrices, and resource economies |
-| [DataSheets](https://github.com/haruchanz64/DataSheets) | Data Pipeline | UI Toolkit editor for importing `.csv`, `.tsv`, and `.xlsx` sheets into ScriptableObjects, batch creation, bulk editing, renaming, C# class generation, and CSV round-trip export |
+| [LevelDesignKit](https://github.com/haruchanz64/LevelDesignKit) | Editor Workflow | Unity 2D and 3D placement suite with a UI Toolkit palette, Scene View overlay, snapping, brushes, and Tilemap painting |
+| [CutsceneDirector](https://github.com/haruchanz64/CutsceneDirector) | Timeline Orchestration | Unity Timeline orchestration with priority queuing, dynamic actor binding, skip locks and checkpoints, custom tracks, and a UI Toolkit workbench |
+| [UtilityAgents](https://github.com/haruchanz64/UtilityAgents) | Decision Systems | Utility AI runtime with parametric response curves, compensated scoring, a what-if simulator, and a UI Toolkit debugger |
+| [DeveloperDiagnostics](https://github.com/haruchanz64/DeveloperDiagnostics) | Diagnostics | Runtime issue reporting, reproduction capture, and a typed developer command console with release-build stripping |
+| [EconomyAndBalanceSimulator](https://github.com/haruchanz64/EconomyAndBalanceSimulator) | Simulation | Runtime simulation library and editor for progression curves, Monte Carlo probability analysis, matchup matrices, and resource economies |
+| [DataSheets](https://github.com/haruchanz64/DataSheets) | Data Pipeline | Editor workflow for importing CSV, TSV, and XLSX data into ScriptableObjects, batch editing, class generation, and export |
 
 <details>
 <summary><strong>More Open-Source Unity Packages (5)</strong></summary>
@@ -28,8 +27,8 @@ I'm Haru, a software engineer building full-stack mobile apps, backend systems, 
 | :--- | :--- | :--- |
 | [EventAudit](https://github.com/haruchanz64/EventAudit) | Static Auditing | Editor scanner for finding, validating, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
 | [SecureSave](https://github.com/haruchanz64/SecureSave) | Security & Storage | Save storage library with authenticated AES-CBC + HMAC-SHA256 envelopes, atomic writes, and `.bak` recovery |
-| [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Character Systems | Modular character controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
-| [PlayablesAnimator](https://github.com/haruchanz64/PlayablesAnimator) | Animation Systems | Code-driven 2D/3D animation controller on the Playables API without AnimatorController state graphs, with a UI Toolkit debugger |
+| [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Character Systems | Modular controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
+| [PlayablesAnimator](https://github.com/haruchanz64/PlayablesAnimator) | Animation Systems | Code-driven 2D/3D animation controller on the Playables API with a UI Toolkit debugger |
 | [AssetPolicy](https://github.com/haruchanz64/AssetPolicy) | Asset Pipeline | Rule-driven Editor pipeline for auditing and enforcing Sprite, UI, Texture, 3D Model, and Audio import settings |
 
 </details>
@@ -38,17 +37,16 @@ I'm Haru, a software engineer building full-stack mobile apps, backend systems, 
 
 | Area | Tech |
 | :--- | :--- |
-| Languages | C#, Dart |
-| Frameworks and engines | Flutter, Unity |
-| Databases and backend | PostgreSQL, Supabase |
-| Tools | JetBrains Rider, Visual Studio, VS Code, Git, Docker, Figma |
+| Languages | C# |
+| Frameworks and engines | Unity, UI Toolkit, UPM |
+| Tools | JetBrains Rider, Visual Studio, VS Code, Git, Docker |
 
 ## Background
 
-- **College Instructor**, University of Caloocan City (July 2026 to present). I teach OOP, systems architecture, Unity (C#) prototyping, math, physics, AI, networking, and production pipelines.
-- **Full-Stack Software Engineer**, PicStar Software OPC (August 2025 to October 2026). I was the sole engineer on PicStar, a Flutter and Supabase social app shipped to the Google Play Store.
-- **Quality Assurance Analyst and Playtester**, GridLock-Games Studio (December 2022 to April 2025). I tested in-development builds, reproduced regressions, and verified fixes across release cycles.
+- **College Instructor**, University of Caloocan City (July 2026 to present). I teach programming, systems architecture, AI, networking, and rapid prototyping with Unity and C#.
+- **Software Engineer, Contract**, PicStar Software OPC (August 2025 to October 2026). Delivered PicStar using Flutter, Supabase, and PostgreSQL.
+- **QA Analyst and Tester**, software studio roles (December 2022 to April 2025). Focused on regression testing, reproducible defect reports, and release verification.
 
 ## Contact
 
-I am open to software engineering, full-stack, gameplay and tools programming, and technical design roles, as well as freelance projects and technical collaborations. Reach me through the contact form at [haruchanz64.github.io/#contact](https://haruchanz64.github.io/#contact) or on [LinkedIn](https://www.linkedin.com/in/aronjakeradam/).
+I'm open to gameplay and tools programming roles focused on Unity and C#, plus technical collaborations. Reach me through the contact form at [haruchanz64.github.io/#contact](https://haruchanz64.github.io/#contact) or on [LinkedIn](https://www.linkedin.com/in/aronjakeradam/).
