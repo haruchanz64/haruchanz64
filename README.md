@@ -44,7 +44,7 @@ I'm Haru, a Software Engineer focused on gameplay systems and Unity/C# tools pro
 ## Background
 
 - **College Instructor**, University of Caloocan City (July 2026 to present). I teach programming, systems architecture, AI, networking, and rapid prototyping with Unity and C#.
-- **Software Engineer, Contract**, PicStar Software OPC (August 2025 to October 2026). Delivered PicStar using Flutter, Supabase, and PostgreSQL.
+- **Software Engineer, Contract**, PicStar Software OPC (August 2025 to December 2026). Delivered PicStar using Flutter, Supabase, and PostgreSQL.
 - **QA Analyst and Tester**, software studio roles (December 2022 to April 2025). Focused on regression testing, reproducible defect reports, and release verification.
 
 ## Contact
