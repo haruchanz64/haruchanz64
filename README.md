@@ -25,7 +25,7 @@ I'm Haru, a Software Engineer focused on gameplay systems and Unity/C# tools pro
 
 | Repository | Area | What it does |
 | :--- | :--- | :--- |
-| [EventAudit](https://github.com/haruchanz64/EventAudit) | Static Auditing | Editor scanner for finding, validating, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
+| [EventAuditor](https://github.com/haruchanz64/EventAuditor) | Static Auditing | Editor scanner for finding, validating, and cleaning up broken or unused UnityEvent listeners across scenes, prefabs, and ScriptableObjects |
 | [SecureSave](https://github.com/haruchanz64/SecureSave) | Security & Storage | Save storage library with authenticated AES-CBC + HMAC-SHA256 envelopes, atomic writes, and `.bak` recovery |
 | [CharacterMotor](https://github.com/haruchanz64/CharacterMotor) | Character Systems | Modular controller supporting CharacterController, Rigidbody, and Rigidbody2D via swappable locomotion modules and a UI Toolkit debugger |
 | [PlayablesAnimator](https://github.com/haruchanz64/PlayablesAnimator) | Animation Systems | Code-driven 2D/3D animation controller on the Playables API with a UI Toolkit debugger |
