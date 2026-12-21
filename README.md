@@ -1,6 +1,6 @@
-# Aron Jake S. Radam (Haru)
+# Aron Jake S. Radam
 
-I'm Haru, a software engineer working on Unity/C# gameplay systems and open-source tools.
+I'm Aron Jake, a software engineer working on Unity/C# gameplay systems and open-source tools.
 
 [Portfolio](https://haruchanz64.github.io) · [LinkedIn](https://www.linkedin.com/in/aronjakeradam/) · [Bluesky](https://bsky.app/profile/haruchanz64.bsky.social) · [DEV](https://dev.to/haruchanz64)
 
