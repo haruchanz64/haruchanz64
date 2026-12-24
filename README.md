@@ -26,7 +26,7 @@ I'm Aron Jake, a software engineer working on Unity/C# gameplay systems and open
 ## Background
 
 - College Instructor, University of Caloocan City (July 2026 to present)
-- Software Engineer (Contract), PicStar Software OPC (August 2025 to October 2026)
+- Lead Software Engineer (Full-Time), PicStar Software OPC (August 2025 to October 2026)
 - Quality Assurance Analyst (Intern) and Video Game Playtester, GridLock-Games Studio (December 2022 to April 2025)
 
 ## Contact
