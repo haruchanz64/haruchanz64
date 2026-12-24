@@ -6,6 +6,7 @@ I'm Aron Jake, a software engineer working on Unity/C# gameplay systems and open
 
 ## Tools
 
+- [GameplayAbilities](https://github.com/haruchanz64/GameplayAbilities): Zero-dependency Gameplay Ability System (GAS-lite) with hierarchical tags, data-driven attributes, effects, prediction/rollback hooks, and a UI Toolkit workbench.
 - [LevelDesignKit](https://github.com/haruchanz64/LevelDesignKit): 2D/3D Unity placement tools with a UI Toolkit palette, brushes, snapping, and Tilemap painting.
 - [CutsceneDirector](https://github.com/haruchanz64/CutsceneDirector): Unity Timeline orchestration with priority queuing, dynamic actor binding, skip checkpoints, and custom tracks.
 - [UtilityAgents](https://github.com/haruchanz64/UtilityAgents): Utility AI runtime with response curves, compensated scoring, a what-if simulator, and a UI Toolkit debugger.
