@@ -1,6 +1,6 @@
 # Aron Jake S. Radam
 
-Gameplay & tools programmer in Metro Manila, Philippines. Building open-source Unity editor extensions, runtime systems, diagnostics, and simulation utilities in C#.
+Gameplay & tools programmer in Metro Manila, Philippines. Building open-source Unity editor extensions, asset pipelines, save utilities, animation, and movement systems in C#.
 
 [Portfolio](https://haruchanz64.github.io) · [LinkedIn](https://www.linkedin.com/in/aronjakeradam/) · [Discord](https://discord.com/users/1467554639527547125) · [Say hi](https://haruchanz64.github.io/#contact)
 
