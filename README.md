@@ -6,12 +6,11 @@ Gameplay & tools programmer in Metro Manila, Philippines. Building open-source U
 
 ## Selected Tools
 
-- [GameplayAbilities](https://github.com/haruchanz64/GameplayAbilities): Zero-dependency Gameplay Ability System (GAS-lite) with tags, attributes, effects, and rollback hooks.
-- [LevelDesignKit](https://github.com/haruchanz64/LevelDesignKit): 2D/3D Unity placement suite with UI Toolkit palette, brushes, snapping, and Tilemap painting.
-- [CutsceneDirector](https://github.com/haruchanz64/CutsceneDirector): Unity Timeline orchestration with priority queuing, dynamic actor binding, and skip checkpoints.
-- [UtilityAgents](https://github.com/haruchanz64/UtilityAgents): Utility AI runtime with response curves, compensated scoring, and a UI Toolkit debugger.
-- [DeveloperDiagnostics](https://github.com/haruchanz64/DeveloperDiagnostics): In-game bug reporter, repro capture, and command console with release-build stripping.
-- [EconomyAndBalanceSimulator](https://github.com/haruchanz64/EconomyAndBalanceSimulator): Math and simulation library/editor for progression curves, Monte Carlo odds, and economies.
+- [AssetPolicy](https://github.com/haruchanz64/AssetPolicy): Rule-driven Unity Editor pipeline for auditing and enforcing Sprite, Texture, 3D Model, and Audio import settings.
+- [SecureSave](https://github.com/haruchanz64/SecureSave): Unity save storage library with authenticated AES-CBC + HMAC-SHA256 envelopes, atomic writes, and `.bak` recovery.
+- [EventAuditor](https://github.com/haruchanz64/EventAuditor): Unity Editor scanner for finding, validating, reporting, and cleaning up broken or unused `UnityEvent` listeners.
+- [PlayablesAnimator](https://github.com/haruchanz64/PlayablesAnimator): Code-driven 2D and 3D Unity animation controller built on the Playables API without `AnimatorController` state graphs.
+- [CharacterMotor](https://github.com/haruchanz64/CharacterMotor): Modular Unity character controller with swappable `CharacterController`, `Rigidbody`, and `Rigidbody2D` backends.
 
 ## Experience
 
