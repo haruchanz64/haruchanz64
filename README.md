@@ -1,6 +1,6 @@
 # Aron Jake S. Radam
 
-Software engineer in Metro Manila, Philippines. Building reliable C# libraries, developer tooling, and cross-platform apps—from static analysis and authenticated storage to shipped mobile software.
+Software engineer in Metro Manila, Philippines. I build C# libraries, developer tooling, and cross-platform apps, including static analysis scanners, authenticated save storage, and shipped mobile software.
 
 [Portfolio](https://haruchanz64.github.io) · [LinkedIn](https://www.linkedin.com/in/aronjakeradam/) · [Discord](https://discord.com/users/1467554639527547125) · [Say hi](https://haruchanz64.github.io/#contact)
 
